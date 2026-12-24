@@ -100,7 +100,7 @@ export default function Home() {
   const [closetView,setClosetView] = useState('favorites');
   const [baseItems,setItems] = useState(fashionApiService.initialCatalog);
   const [brandResults,setBrandResults] = useState({items:[],nike:'idle',shopping:'idle'});
-  const [pageSize,setPageSize] = useState(10);
+  const [pageSize,setPageSize] = useState(50);
   const [page,setPage] = useState(1);
   const [lookup,setLookup] = useState({query:'',brand:'',attempt:0});
   const [looking,setLooking] = useState(false);
